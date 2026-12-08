@@ -104,7 +104,7 @@ function UpdateGraduatePage() {
       <p className="text-lg">Level Up {getCurrentYear()}</p>
       <h1 className="text-4xl md:text-7xl">Update Graduate</h1>
 
-      <div className="min-h-screen bg-gray-100 p-0 sm:p-12">
+      <div className="min-h-screen bg-black-100 p-0 sm:p-12">
         <div className="mx-auto max-w-md px-6 py-12 bg-space border-0 shadow-lg sm:rounded-3xl">
           <form onSubmit={handleSubmit} className="styled-table">
             <div>
