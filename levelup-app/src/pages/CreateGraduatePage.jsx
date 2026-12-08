@@ -57,7 +57,7 @@ function CreateGraduatePage() {
         <div className="mx-auto max-w-md px-6 py-12 bg-space border-0 shadow-lg sm:rounded-3xl">
         <form onSubmit={handleSubmit} className="styled-table">
           <div>
-            <label htmlFor="firstName">First Name:</label>
+            <label className="text-solar-gold" htmlFor="firstName">First Name:</label>
             <input
               type="text"
               id="firstName"
@@ -70,7 +70,7 @@ function CreateGraduatePage() {
           </div>
 
           <div>
-            <label htmlFor="lastName">Last Name:</label>
+            <label className="text-solar-gold" htmlFor="lastName">Last Name:</label>
             <input
               type="text"
               id="lastName"
@@ -84,7 +84,7 @@ function CreateGraduatePage() {
           </div>
 
           <div>
-            <label htmlFor="emailAddress">Email Address:</label>
+            <label className="text-solar-gold" htmlFor="emailAddress">Email Address:</label>
             <input
               type="email"
               id="emailAddress"
@@ -97,7 +97,7 @@ function CreateGraduatePage() {
           </div>
 
           <div>
-            <label htmlFor="phoneNumber">Phone Number:</label>
+            <label className="text-solar-gold" htmlFor="phoneNumber">Phone Number:</label>
             <input
               type="tel"
               id="phoneNumber"
@@ -109,7 +109,7 @@ function CreateGraduatePage() {
           </div>
 
           <div>
-            <label htmlFor="dateOfBirth">Date of Birth:</label>
+            <label className="text-solar-gold" htmlFor="dateOfBirth">Date of Birth:</label>
             <input
               type="date"
               id="dateOfBirth"

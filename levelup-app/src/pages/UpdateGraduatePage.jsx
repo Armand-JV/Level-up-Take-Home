@@ -108,7 +108,7 @@ function UpdateGraduatePage() {
         <div className="mx-auto max-w-md px-6 py-12 bg-space border-0 shadow-lg sm:rounded-3xl">
           <form onSubmit={handleSubmit} className="styled-table">
             <div>
-              <label htmlFor="firstName">First Name:</label>
+              <label className="text-solar-gold" htmlFor="firstName">First Name:</label>
               <input
                 type="text"
                 id="firstName"
@@ -121,7 +121,7 @@ function UpdateGraduatePage() {
             </div>
 
             <div>
-              <label htmlFor="lastName">Last Name:</label>
+              <label className="text-solar-gold" htmlFor="lastName">Last Name:</label>
               <input
                 type="text"
                 id="lastName"
@@ -134,7 +134,7 @@ function UpdateGraduatePage() {
             </div>
 
             <div>
-              <label htmlFor="emailAddress">Email Address:</label>
+              <label className="text-solar-gold" htmlFor="emailAddress">Email Address:</label>
               <input
                 type="email"
                 id="emailAddress"
@@ -147,7 +147,7 @@ function UpdateGraduatePage() {
             </div>
 
             <div>
-              <label htmlFor="phoneNumber">Phone Number:</label>
+              <label className="text-solar-gold" htmlFor="phoneNumber">Phone Number:</label>
               <input
                 type="tel"
                 id="phoneNumber"
@@ -159,7 +159,7 @@ function UpdateGraduatePage() {
             </div>
 
             <div>
-              <label htmlFor="dateOfBirth">Date of Birth:</label>
+              <label className="text-solar-gold" htmlFor="dateOfBirth">Date of Birth:</label>
               <input
                 type="date"
                 id="dateOfBirth"
@@ -173,7 +173,7 @@ function UpdateGraduatePage() {
             <button
               type="submit"
               style={{ cursor: "pointer" }}
-              className="w-full text-pixel space-y-4 rounded-full bg-solar-gold px-8 py-3 text-2xl text-orbit-green"
+              className="w-full text-pixel space-y-4 rounded-full bg-rocket-red px-8 py-3 text-2xl text-orbit-green"
             >
               Update Graduate
             </button>
