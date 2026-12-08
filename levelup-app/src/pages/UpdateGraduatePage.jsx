@@ -175,7 +175,7 @@ function UpdateGraduatePage() {
               style={{ cursor: "pointer" }}
               className="w-full text-pixel space-y-4 rounded-full bg-rocket-red px-8 py-3 text-2xl text-orbit-green"
             >
-              Update Graduate
+              Update Graduate <img className="inline max-w-[50px]" src="/assets/icons/rocket_white.webp" alt="White-Rocket" />
             </button>
             {/* TODO: STILL NEED TO MAKE THE SKILLS SECTION */}
           </form>
