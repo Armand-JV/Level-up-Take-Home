@@ -13,33 +13,33 @@ public class EfRepository<T>(LevelUpDbContext context) : IRepository<T> where T 
     private readonly LevelUpDbContext _context = context;
     private readonly DbSet<T> _set = context.Set<T>();
 
-        public async Task<IEnumerable<Graduate>> GetAllGraduatesAsync()
+        virtual public async Task<IEnumerable<T>> GetAllAsync()
     {
-        return await _context.Graduates.ToListAsync();
-    }
-        public async Task<Graduate?> GetByIdAsync(int id)
+        return await _context.Set<T>().ToListAsync(); 
+    }   
+        virtual public async Task<T?> GetByIdAsync(Guid id)
     {
-        return await _context.Graduates.FindAsync(id);
+        return await _context.Set<T>().FindAsync(id);
     }
 
-        public async Task<Graduate> CreateAsync(Graduate graduate)
+        public async Task<T> CreateAsync(T graduate)
     {
-        _context.Graduates.Add(graduate);
+        _context.Set<T>().Add(graduate);
         await _context.SaveChangesAsync();
         return graduate;
     }
-public async Task<bool> UpdateAsync(Graduate graduate)
+public async Task<bool> UpdateAsync(T graduate)
     {
-        _context.Graduates.Update(graduate);
+        _context.Set<T>().Update(graduate);
         return await _context.SaveChangesAsync() > 0;
     }
 
-    public async Task<bool> DeleteAsync(int id)
+    public async Task<bool> DeleteAsync(Guid id)
     {
-        var graduate = await _context.Graduates.FindAsync(id);
+        var graduate = await _context.Set<T>().FindAsync(id);
         if (graduate == null) return false;
 
-        _context.Graduates.Remove(graduate);
+        _context.Set<T>().Remove(graduate);
         return await _context.SaveChangesAsync() > 0;
     }
 }
