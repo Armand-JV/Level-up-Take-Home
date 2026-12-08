@@ -37,6 +37,10 @@ public static class DependencyInjection
                 services.AddScoped(typeof(IRepository<>), typeof(EfRepository<>));
                 break;
 
+            case DatabaseProvider.JsonFile:
+                services.AddScoped(typeof(IRepository<>), typeof(JsonFileRepository<>));
+                break;
+
             default:
                 throw new InvalidOperationException($"Unsupported Database:Provider '{options.Provider}'.");
         }

@@ -11,10 +11,9 @@ public interface IRepository<T> where T : class, IEntity
 {    
     // TODO: Define the data access operations your services need.
     Task<IEnumerable<T>> GetAllAsync();
-    Task<T?> GetByIdAsync(Guid id);
-    Task<T> CreateAsync(T entity);
-    Task<bool> UpdateAsync(T entity);
-    Task<bool> DeleteAsync(Guid id);
-    // Task save changes get Called in DeleteAsync
-    // Task SaveChangesAsync();
+    Task<T?> GetByIdAsync(int id);
+    Task CreateAsync(T entity);
+    void Update(T entity);
+    void Delete(T entity);
+    Task SaveChangesAsync();
 }

@@ -3,14 +3,10 @@
     "",
     "\\levelup-api",
     "\\levelup-api\\src",
+    "\\levelup-api\\src\\LevelUp.Api",
     "\\levelup-api\\src\\LevelUp.Application",
-    "\\levelup-api\\src\\LevelUp.Domain",
-    "\\levelup-api\\src\\LevelUp.Domain\\Entities",
-    "\\levelup-api\\src\\LevelUp.Infrastructure",
-    "\\levelup-api\\src\\LevelUp.Infrastructure\\Persistence",
-    "\\levelup-api\\src\\LevelUp.Infrastructure\\Persistence\\Configurations",
-    "\\levelup-api\\src\\LevelUp.Infrastructure\\Persistence\\Repositories"
+    "\\levelup-api\\src\\LevelUp.Application\\Graduates"
   ],
-  "SelectedNode": "\\levelup-api\\src\\LevelUp.Infrastructure\\Persistence\\Configurations\\GraduateConfiguration.cs",
+  "SelectedNode": "\\levelup-api\\src\\LevelUp.Application\\Graduates\\GraduateService.cs",
   "PreviewInSolutionExplorer": false
 }

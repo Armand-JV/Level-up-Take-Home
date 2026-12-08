@@ -1,4 +1,3 @@
-using System.Text.Json.Serialization;
 using LevelUp.Application;
 using LevelUp.Infrastructure;
 
@@ -10,12 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure(builder.Configuration);
 
-
-builder.Services.AddControllers().AddJsonOptions(options =>
-{
-    options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
-});
-
+builder.Services.AddControllers();
 builder.Services.AddProblemDetails();
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
@@ -31,8 +25,6 @@ builder.Services.AddCors(options =>
 });
 
 var app = builder.Build();
-
-
 
 await app.Services.InitialiseDatabaseAsync();
 
