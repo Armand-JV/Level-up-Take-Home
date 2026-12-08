@@ -63,7 +63,8 @@ public class GraduateService : IGraduateService
 
         originalGraduate.IsDeleted = true;
 
-        
+        // Used google AI to figure out forgot to call the repository updated method.(on next line)
+        await _graduates.UpdateAsync(originalGraduate);
         return true;
 
     }

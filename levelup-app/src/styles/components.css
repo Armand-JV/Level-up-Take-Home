@@ -33,4 +33,27 @@
     text-transform: uppercase;
     letter-spacing: 0.08em;
   }
+  /* Table Layout for Grads*/
+  .styled-table {
+    border-collapse: collapse; /* Merges adjacent cell borders into single lines */
+    width: 100%;
+  }
+  .styled-table th,
+  .styled-table td {
+    border: 1px solid #cccccc; /* Adds vertical and horizontal grid lines */
+    padding: 8px 12px;
+    text-align: left;
+  }
+
+  /* Form layout to create grads*/
+  .styled-form {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  }
+  
 }
