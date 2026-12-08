@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { getCurrentYear } from "../utils/date.js";
 import { Link, Navigate } from "react-router";
+import { paths } from "../routes/paths.js";
 /**
  * Lists every graduate. Connects to: GET /api/graduates
  * Design: levelup-designs/{desktop,mobile}/view_all_graduates_page.png
@@ -89,13 +90,13 @@ function ViewAllGraduatesPage() {
               <td>{g.dateEdited ?? "Un-Edited"}</td>
               <td>
                 <Link
-                to={`/graduates/${g.id}`}
+                to={paths.viewGraduate(g.graduateId)}
                 className="text-pixel w-fit rounded-full bg-alien-green px-8 py-3 text-2xl text-orbit-green"
 
                 >View
                 </Link>
                 <Link
-                  to={`/graduates/${g.id}/edit`}
+                  to={paths.updateGraduate(g.graduateId)}
                   className="text-pixel w-fit rounded-full bg-lunar-blue px-8 py-3 text-2xl text-orbit-green"
                 >
                   Edit

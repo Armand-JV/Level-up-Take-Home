@@ -12,6 +12,9 @@ function UpdateGraduatePage() {
   const navigate = useNavigate();
   const API_URL = `http://localhost:5045/api/Graduates/${id}`;
 
+  console.log("Current URL:", window.location.pathname);
+  console.log("Route params:", params);
+
   const initialFormState = {
     firstName: "",
     lastName: "",
