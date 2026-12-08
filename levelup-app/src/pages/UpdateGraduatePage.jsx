@@ -77,8 +77,9 @@ function UpdateGraduatePage() {
           "Content-Type": "application/json",
         },
         // Used AI for: Added the missing body! Include graduateId in case your backend expects it. Copied over the CreatGraduatePage and debugged the rest with AI.(time constraint)
+        
         body: JSON.stringify({
-          graduateId: Number(id),
+          graduateId: (id), //Seems it messed me up 
           ...formData,
         }),
       });
@@ -174,7 +175,7 @@ function UpdateGraduatePage() {
               style={{ cursor: "pointer" }}
               className="w-full text-pixel space-y-4 rounded-full bg-solar-gold px-8 py-3 text-2xl text-orbit-green"
             >
-              Save
+              Update Graduate
             </button>
             {/* TODO: STILL NEED TO MAKE THE SKILLS SECTION */}
           </form>
