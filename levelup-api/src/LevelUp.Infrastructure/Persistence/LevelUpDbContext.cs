@@ -1,5 +1,7 @@
+using System.Runtime.ExceptionServices;
 using LevelUp.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
+
 
 namespace LevelUp.Infrastructure.Persistence;
 
@@ -7,10 +9,13 @@ namespace LevelUp.Infrastructure.Persistence;
 public class LevelUpDbContext(DbContextOptions<LevelUpDbContext> options) : DbContext(options)
 {
     public DbSet<Graduate> Graduates => Set<Graduate>();
+    public DbSet<Skill> Skills => Set<Skill>(); 
+
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         // Picks up every IEntityTypeConfiguration<T> in this project (see Persistence/Configurations).
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(LevelUpDbContext).Assembly);
+        modelBuilder.Entity<Graduate>().HasQueryFilter(g => !g.IsDeleted);
     }
 }
