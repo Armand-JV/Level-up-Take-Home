@@ -15,6 +15,7 @@ function ViewGraduatePage() {
 
       {/* TODO: Recreate the design and load the graduate from the API. */}
       <p className="mt-8 text-stardust">Graduate id: {graduateId}</p>
+      <h1 className="text-4xl md:text-7xl" >Incomplete</h1>
     </section>
   );
 }
